@@ -88,7 +88,7 @@ var Map = React.createClass({displayName: "Map",
 
       self.control = L.Routing.control({
         waypoints: MapUtils.generateShortestPath(startPoint, waypoints),
-        router: L.Routing.mapbox('pk.eyJ1IjoibG9zaWsiLCJhIjoiY2tobmg3a3pkMGZnZjJ0bDF3NWVrNDh4MiJ9.LydjoGpORwJoiqabKnxTOQ', { profile: pathType, language: 'ru' }),
+        router: L.Routing.mapbox('<mapbox-api-key>', { profile: pathType, language: 'ru' }),
         showAlternatives: false,
         routeWhileDragging: false,
         show: false,
